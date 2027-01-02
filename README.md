@@ -15,6 +15,7 @@
  | [my-cli-json](https://github.com/Lwx-730/my-cli-json) | 把 df/free/uptime/ps 等命令输出解析成结构化 JSON，装饰器自动注册解析器 | Python · 标准库 · CLI| [![CI](https://github.com/Lwx-730/my-cli-json/actions/workflows/ci.yml/badge.svg)](https://github.com/Lwx-730/my-cli-json/actions) |
  | [my-webhook-deploy](https://github.com/Lwx-730/my-webhook-deploy) | 强制 HMAC-SHA256 验签的 GitHub Webhook 自动部署服务，防伪造与命令注入 | Python · HTTP · HMAC | [![CI](https://github.com/Lwx-730/my-webhook-deploy/actions/workflows/ci.yml/badge.svg)](https://github.com/Lwx-730/my-webhook-deploy/actions) |
   | [my-grafana-backup](https://github.com/Lwx-730/my-grafana-backup) | 通过 Grafana API 批量备份/恢复仪表盘、数据源与告警规则，带 manifest 与归档安全校验 | Python · REST API · tar.gz | [![CI](https://github.com/Lwx-730/my-grafana-backup/actions/workflows/ci.yml/badge.svg)](https://github.com/Lwx-730/my-grafana-backup/actions) |
+ | [my-ops-panel](https://github.com/Lwx-730/my-ops-panel) | 声明式运维按钮面板：参数白名单、用户组 ACL、PBKDF2 登录、超时杀进程组与执行审计 | Python · HTTP · 单文件 Web UI | [![CI](https://github.com/Lwx-730/my-ops-panel/actions/workflows/ci.yml/badge.svg)](https://github.com/Lwx-730/my-ops-panel/actions) |
   
 <!--
   如何新增项目（这段注释不会显示在页面上）：
@@ -28,7 +29,7 @@
 
 ## 技术栈
 
-`Python` · `NumPy` · `Scapy` · `socket` · `ThreadPoolExecutor` · `HMAC-SHA256 ` · `HTTP` · `unittest` · `GitHub Actions` · `Ubuntu 24.04 LTS`
+`Python` · `NumPy` · `Scapy` · `socket` · `ThreadPoolExecutor` · `HMAC-SHA256 ` · `PBKDF2` · `HTTP` · `unittest` · `GitHub Actions` · `Ubuntu 24.04 LTS`
 
 ## 关于
 
