@@ -27,7 +27,7 @@
 
 ## 技术栈
 
-`Python` · `NumPy` · `Scapy` · `socket` · `ThreadPoolExecutor` · `unittest` · `GitHub Actions` · `Ubuntu 24.04 LTS`
+`Python` · `NumPy` · `Scapy` · `socket` · `ThreadPoolExecutor` · `HMAC-SHA256 ` · `HTTP` ·· `unittest` · `GitHub Actions` · `Ubuntu 24.04 LTS`
 
 ## 关于
 
