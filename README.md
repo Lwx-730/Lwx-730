@@ -14,7 +14,8 @@
 | [my-digit-classifier](https://github.com/Lwx-730/my-digit-classifier) | 纯 NumPy 手写三层全连接网络，反向传播 + mini-batch SGD 做数字分类 | Python · NumPy · MLP | [![CI](https://github.com/Lwx-730/my-digit-classifier/actions/workflows/ci.yml/badge.svg)](https://github.com/Lwx-730/my-digit-classifier/actions) |
  | [my-cli-json](https://github.com/Lwx-730/my-cli-json) | 把 df/free/uptime/ps 等命令输出解析成结构化 JSON，装饰器自动注册解析器 | Python · 标准库 · CLI| [![CI](https://github.com/Lwx-730/my-cli-json/actions/workflows/ci.yml/badge.svg)](https://github.com/Lwx-730/my-cli-json/actions) |
  | [my-webhook-deploy](https://github.com/Lwx-730/my-webhook-deploy) | 强制 HMAC-SHA256 验签的 GitHub Webhook 自动部署服务，防伪造与命令注入 | Python · HTTP · HMAC | [![CI](https://github.com/Lwx-730/my-webhook-deploy/actions/workflows/ci.yml/badge.svg)](https://github.com/Lwx-730/my-webhook-deploy/actions) |
- 
+  | [my-grafana-backup](https://github.com/Lwx-730/my-grafana-backup) | 通过 Grafana API 批量备份/恢复仪表盘、数据源与告警规则，带 manifest 与归档安全校验 | Python · REST API · tar.gz | [![CI](https://github.com/Lwx-730/my-grafana-backup/actions/workflows/ci.yml/badge.svg)](https://github.com/Lwx-730/my-grafana-backup/actions) |
+  
 <!--
   如何新增项目（这段注释不会显示在页面上）：
   在上方表格末尾复制一行，替换项目名、简介、技术栈、CI 徽章里的仓库名即可，例如：
