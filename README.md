@@ -12,8 +12,9 @@
 | [my-network-scanner](https://github.com/Lwx-730/my-network-scanner) | LAN 存活主机发现，ARP / ICMP / TCP SYN 三模式 + CIDR + MAC 厂商识别 | Python · Scapy · 原始包 | [![CI](https://github.com/Lwx-730/my-network-scanner/actions/workflows/ci.yml/badge.svg)](https://github.com/Lwx-730/my-network-scanner/actions) |
 | [my-net-audit](https://github.com/Lwx-730/my-net-audit) | 四合一网络探测：TCP 端口状态细分、UDP 判定、ICMP 存活、TTL 推断 OS | Python · Scapy · 并发 | [![CI](https://github.com/Lwx-730/my-net-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/Lwx-730/my-net-audit/actions) |
 | [my-digit-classifier](https://github.com/Lwx-730/my-digit-classifier) | 纯 NumPy 手写三层全连接网络，反向传播 + mini-batch SGD 做数字分类 | Python · NumPy · MLP | [![CI](https://github.com/Lwx-730/my-digit-classifier/actions/workflows/ci.yml/badge.svg)](https://github.com/Lwx-730/my-digit-classifier/actions) |
- | [my-cli-json](https://github.com/Lwx-730/my-cli-json) | 把 Linux 常用命令的文本输出转换成结构化 JSON，方便直接喂给 jq 或 Python 脚本。纯 Python 标准库实现，零第三方依赖，面向运维日常场景重新设计架构。 | Python | [![CI](https://github.com/Lwx-730/my-cli-json/actions/workflows/ci.yml/badge.svg)](https://github.com/Lwx-730/my-cli-json/actions) |
-
+ | [my-cli-json](https://github.com/Lwx-730/my-cli-json) | 把 df/free/uptime/ps 等命令输出解析成结构化 JSON，装饰器自动注册解析器 | Python · 标准库 · CLI| [![CI](https://github.com/Lwx-730/my-cli-json/actions/workflows/ci.yml/badge.svg)](https://github.com/Lwx-730/my-cli-json/actions) |
+ | [my-webhook-deploy](https://github.com/Lwx-730/my-webhook-deploy) | 强制 HMAC-SHA256 验签的 GitHub Webhook 自动部署服务，防伪造与命令注入 | Python · HTTP · HMAC | [![CI](https://github.com/Lwx-730/my-webhook-deploy/actions/workflows/ci.yml/badge.svg)](https://github.com/Lwx-730/my-webhook-deploy/actions) |
+ 
 <!--
   如何新增项目（这段注释不会显示在页面上）：
   在上方表格末尾复制一行，替换项目名、简介、技术栈、CI 徽章里的仓库名即可，例如：
